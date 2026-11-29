@@ -2,7 +2,7 @@
   "id": "tov-vanguard",
   "title": "Tales of the Valiant: Vanguard Class",
   "description": "The Vanguard class from Tales of the Valiant Player's Guide 2 (Bulwark, Herald, and Marshal subclasses) for the dnd5e system. Personal-use conversion.",
-  "version": "1.3.0",},
+  "version": "1.3.0",
   "manifest": "https://githubusercontent.com",
   "download": "https://github.com/kevinrmahoney/foundryvtt-tov-vanguard/releases/download/v1.1.0/foundryvtt-tov-vanguard-main.zip"
   "authors": [
